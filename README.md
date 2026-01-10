@@ -1,6 +1,6 @@
 # SYD-Trisha-Mehedy
 
-# Networking And Cybersecurity Project
+# COIT20246 Networking And Cybersecurity Project
 
 Group Members:
 
