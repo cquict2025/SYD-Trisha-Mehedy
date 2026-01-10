@@ -1,4 +1,3 @@
-# SYD-Trisha-Mehedy
 
 # COIT20246 Networking And Cybersecurity Project
 
@@ -11,3 +10,6 @@ Student 2: Mehedy Hassan
 Tutor: Mohammad Mohammad
 
 Campus: Sydney
+
+# Project report
+
