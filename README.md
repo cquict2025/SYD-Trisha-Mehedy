@@ -13,5 +13,16 @@ Campus: Sydney
 
 ## Project report
 
-.[Project plan](.md)
+[Project plan](.md)
 
+[Network Design](.md)
+
+[Cloud Service](.md)
+
+[Security](.md)
+
+[Ethical Issues](.md)
+
+[Project Reflection](.md)
+
+[Project plan](.md)
